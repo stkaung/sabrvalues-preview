@@ -123,11 +123,11 @@ export default function BrainrotCarousel() {
   const extendedBrainrots = [...brainrots, ...brainrots, ...brainrots, ...brainrots, ...brainrots];
 
   return (
-    <div className="relative w-full max-w-6xl mx-auto px-4 sm:px-0">
+    <div className="relative w-full max-w-6xl mx-auto overflow-hidden">
       {/* Left Arrow */}
       <button
         onClick={goToPrevious}
-        className="absolute left-0 sm:left-0 top-1/2 -translate-y-1/2 translate-x-0 sm:-translate-x-6 lg:-translate-x-12 z-20 bg-[#4F46E5] rounded-full flex items-center justify-center cursor-pointer hover:bg-[#6366F1] transition-colors w-10 h-10 sm:w-12 sm:h-12 shadow-lg"
+        className="absolute left-2 sm:left-4 lg:left-0 top-1/2 -translate-y-1/2 lg:-translate-x-6 z-20 bg-[#4F46E5] rounded-full flex items-center justify-center cursor-pointer hover:bg-[#6366F1] transition-colors w-9 h-9 sm:w-10 sm:h-10 lg:w-12 lg:h-12 shadow-lg"
       >
         <svg
           width="16"
@@ -148,7 +148,7 @@ export default function BrainrotCarousel() {
       </button>
 
       {/* Carousel Container */}
-      <div className="relative overflow-hidden px-8 sm:px-12 lg:px-16">
+      <div className="relative overflow-hidden px-12 sm:px-16 lg:px-20">
         <div 
           ref={containerRef}
           className="flex items-center gap-4 sm:gap-8 transition-transform duration-500 ease-in-out"
@@ -185,7 +185,7 @@ export default function BrainrotCarousel() {
       {/* Right Arrow */}
       <button
         onClick={goToNext}
-        className="absolute right-0 sm:right-0 top-1/2 -translate-y-1/2 -translate-x-0 sm:translate-x-6 lg:translate-x-12 z-20 bg-[#4F46E5] rounded-full flex items-center justify-center cursor-pointer hover:bg-[#6366F1] transition-colors w-10 h-10 sm:w-12 sm:h-12 shadow-lg"
+        className="absolute right-2 sm:right-4 lg:right-0 top-1/2 -translate-y-1/2 lg:translate-x-6 z-20 bg-[#4F46E5] rounded-full flex items-center justify-center cursor-pointer hover:bg-[#6366F1] transition-colors w-9 h-9 sm:w-10 sm:h-10 lg:w-12 lg:h-12 shadow-lg"
       >
         <svg
           width="16"
